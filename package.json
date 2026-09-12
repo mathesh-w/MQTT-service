@@ -1,0 +1,23 @@
+{
+  "name": "mqtt-service",
+  "version": "1.0.0",
+  "description": "learning mqtt with core node",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon --exec tsx src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Mathesh",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "mongodb": "^7.5.0",
+    "mqtt": "^5.15.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "nodemon": "^3.1.14",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  }
+}

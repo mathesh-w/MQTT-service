@@ -35,6 +35,10 @@ class EnvConfig {
     public get mqttQualityTopic(): string {
         return process.env.MQTT_QUALITY_TOPIC!;
     }
+
+    public get publishBreak(): number {
+        return Number(process.env.PUBLISH_BREAK ?? 2000);
+    }
 }
 
 export default EnvConfig;

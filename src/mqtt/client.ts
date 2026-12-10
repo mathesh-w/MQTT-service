@@ -94,6 +94,7 @@ class MqttService {
         });
 
         console.log('Reading saved');
+        console.log("\n");
     }
 
     private isValidReading(body: Reading): boolean {

@@ -33,7 +33,7 @@ export default class Publish {
 
             this.intervalId = setInterval(() => {
                 this.publish();
-            }, 2000);
+            }, this.env.publishBreak);
 
             this.client.on('error', error => {
                 console.error('Publisher MQTT error: ', error);
@@ -48,7 +48,7 @@ export default class Publish {
         let id = this.sensorIds[num];
 
         let value: number;
-        let topic!: string;
+        let topic: string;
         switch (type) {
             case 'flow':
                 value = Number((Math.random() * 100 + 50).toFixed(2)); // 50-150 L/min
